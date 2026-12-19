@@ -2,12 +2,12 @@
 
 # 👋 Hey, I'm Zait Mohamed Yacine
 
-### Mechatronics Student • Software Developer • Builder
+### Mechatronics Student • Systems Programmer • Builder
 
 <p>
-  I build things from low-level systems to full-stack applications.
+  I build things from bare-metal systems to full-stack applications.
   <br/>
-  Interested in game engines, AI, embedded systems, and digital audio synthesis.
+  Focused on compilers, operating systems, game engines, embedded systems, and DSP.
 </p>
 
 </div>
@@ -18,14 +18,15 @@
 
 🎓 **Mechatronics Engineering Student**
 
-💻 Full-stack developer focused on:
-- Web applications
-- Backend architecture
-- Game development
-- Embedded systems
-- Audio engineering
+💻 Systems & full-stack developer focused on:
+- Programming language design & compilers
+- Operating system development (next goal)
+- Game engine architecture
+- Embedded systems & robotics
+- Digital signal processing & audio synthesis
+- Full-stack web applications & backend architecture
 
-⚙️ I enjoy creating systems from scratch, whether it's a game engine, a server architecture, or a voice synthesis engine.
+⚙️ I build systems from scratch — whether it's a game engine, a custom language, a voice synthesizer, or a real-time backend.
 
 ---
 
@@ -61,16 +62,28 @@
 
 # 🚀 Featured Projects
 
+## 🧠 Custom Programming Language — C++ (WIP)
+
+Designing and implementing my own interpreted programming language from the ground up.
+
+Focus areas:
+- Lexical analysis & tokenization
+- AST & parsing
+- Symbol tables & runtime environments
+- Language architecture & interpreter design
+
+---
+
 ## 🎮 Visual Novel Engine — C++ / SDL3
 
 A custom game engine built from scratch for creating visual novels.
 
 Features:
 - Custom rendering pipeline
-- Scene management
-- Audio systems
-- Script interpretation
-- Game architecture
+- Scene & state management
+- Audio playback systems
+- Custom script interpreter
+- Complete game architecture
 
 Built using:
 
@@ -79,77 +92,59 @@ Built using:
 
 ---
 
-## 🎤 Vocaloid Engine (WIP)
+## 🎤 Vocaloid / Formant Synthesis Engine — C++
 
-A personal research project exploring the fundamentals of vocal synthesis.
+A ground-up vocal synthesis engine built without relying on existing voice engines.
 
-Instead of using existing voice engines, this project attempts to simulate singing voices from the ground up.
-
-Exploring:
-- Digital signal processing
+Implemented:
+- Digital signal processing (DSP) pipeline
 - Waveform generation
-- Formant filtering
-- Phoneme synthesis
-- Voice modeling
+- Biquad bandpass formant filtering
+- Phoneme synthesis (vowels, voiced & voiceless consonants)
+- `.wav` audio file generation
 
 ---
 
 ## ⚔️ Typing Card Game
 
-A competitive **1v1 typing-based card battle game**.
+A competitive **1v1 real-time typing-based card battle game**.
 
-Players fight using:
-- Typing speed
-- Accuracy
-- Multiplayer mechanics
-- Real-time gameplay systems
+Features:
+- WPM & accuracy-based combat
+- Buff & debuff card mechanics
+- Real-time multiplayer rooms via WebSockets
+
+---
+
+# 🤖 AI Job Platform
+
+Built an AI-powered recruitment and job-matching platform.
+
+Features:
+- Semantic vector-embedding candidate & job matching
+- AI-assisted hiring workflows
+- Full-stack mobile & backend architecture
 
 ---
 
 # 🌐 IEEE Student Branch Developer
 
-Developer for my IEEE Student Branch.
+IT Manager & Developer for my IEEE Student Branch.
 
 Achievements:
-- Built the official branch website
-- Developed interactive experiences
-- Created games for events
-- Designed technical demonstrations
+- Built the official branch website & registration backend
+- Developed interactive experiences & event games
+- Designed technical demonstrations & workshops
 
 ---
 
-# 🤖 AI Job Platform Startup
+# 🧩 Currently Working On & Exploring
 
-Currently building an AI-powered recruitment platform.
-
-Goals:
-- Smarter candidate matching
-- AI-assisted hiring
-- Better job discovery experience
-
----
-
-# 🧩 Currently Learning
-
-- Machine Learning
-- Digital Signal Processing
-- Advanced C++
-- Computer Graphics
-- AI Systems
-
----
-
-<div align="center">
-
-## 📊 GitHub Stats
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=lebgendev&show_icons=true&theme=tokyonight" />
-
-<br/>
-
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=lebgendev&layout=compact&theme=tokyonight" />
-
-</div>
+- Writing my own programming language
+- Operating System development (aiming to build one from scratch)
+- Advanced C++ & Systems Programming
+- Computer Graphics & Low-Level Architecture
+- Digital Signal Processing & Machine Learning
 
 ---
 
